@@ -7,6 +7,8 @@
  * typed AppErrors so the route/error-handler layer can respond consistently.
  */
 
+require('../lib/node18-web-api');
+
 const cheerio = require('cheerio');
 const config = require('../config');
 const extractors = require('./extractors');

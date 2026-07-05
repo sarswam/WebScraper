@@ -7,6 +7,8 @@
  * app.listen() at import time, which caused EADDRINUSE during tests.
  */
 
+require('./lib/node18-web-api');
+
 const express = require('express');
 const cors = require('cors');
 const helmet = require('helmet');
